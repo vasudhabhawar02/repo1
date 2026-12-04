@@ -8,3 +8,5 @@ elif marks>=40:
     print("C")
 else: 
     print("F")
+
+print("Program End.")
